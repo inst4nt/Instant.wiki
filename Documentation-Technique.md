@@ -5,7 +5,7 @@
 * [Nom de domaine et marque](https://github.com/inst4nt/Instant/wiki/Documentation-Technique#4)
 
 ## <a name="1"></a>Langages et outils de développement
-- API : NodeJS avec ExpressJS
+- API : NodeJS avec ExpressJS et PassportJS
 - Front : React Native
 - Solutions Google Cloud Platform :
   - [API Cloud Vision](https://cloud.google.com/vision/?hl=fr)
@@ -14,9 +14,28 @@
 ## <a name="2"></a>Hébergement
 - Instances de développement hébergées sur [easyname.fr](https://www.easyname.fr/fr)
 ## <a name="3"></a>Rôles et permissions
-- Administrateur
-- Partenaire (= Modérateur)
-- Membres
+<dl>
+  <dt>Administrateur</dt>
+  <dd>
+    Peut administrer la plateforme<br>
+    Peut valider les thèmes d'Instant
+  </dd>
+
+  <dt>Partenaire (modérateur)</dt>
+  <dd>
+    Peut modérer les photos<br>
+    Peut modérer les membres<br>
+    Peut proposer un thème d'Instant
+  </dd>
+
+  <dt>Membre</dt>
+  <dd>
+    Peut soumettre une photo<br>
+    Peut visualiser les photos<br>
+    Peut s'abonner aux autres membres
+  </dd>
+</dl>
+
 ## <a name="4"></a>Nom de domaine et marque
 - DEV : http://dev.instant-app.net/
 - PPD : http://ppd.instant-app.net/
