@@ -41,4 +41,8 @@
 - PPD : http://ppd.instant-app.net/
 - PROD : http://www.instant-app.net/
 
-## <a name="5"></a>Routes API
+## <a name="5"></a>Plan de l'application
+[Schéma](https://i.imgur.com/foXQwk5.png)
+
+## <a name="6"></a>Routes API
+
