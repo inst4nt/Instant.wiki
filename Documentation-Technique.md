@@ -51,8 +51,25 @@
 ![Schéma](https://i.imgur.com/foXQwk5.png)
 
 ## <a name="6"></a>Routes API
+Toutes les routes API ci dessous sont à considérer comme préfixées par l'URL du serveur d'API. 
+L'appel à ces routes retournera systématiquement du JSON, et la page aura systématiquement le header `Content-Type: application/json`
 ### <a name="6get">GET
+`/img/{id}` Retourne les informations liées à l'image ayant pour id `{id}`
+
+`/user/{id}` Retourne les informations publiques liées à l'utilisateur ayant pour id `{id}`
+
+`/me` Retourne les informations liées à l'utilisateur soumettant la requête. L'utilisateur qui soumet la requête est identifié par la présence dans le Header de la valeur liée à `X-AUTH-TOKEN`.
 ### <a name="6post">POST
+
+Toutes les méthodes ci dessous requièrent l'utilisation dans le Header de `X-AUTH-TOKEN`.
+
+`/newImg` Soumet une image dont les informations et paramètres sont passés dans la méthode POST
+
+`/me` Édite le profil de l'utilisateur avec les informations et paramètres passés dans la méthode POST
+
+`/comment/{id}` Soumet un commentaire lié à l'image dont l'id est `{id}`, et dont les informations et paramètres sont passés dans la méthode POST
+
+
 ### <a name="6delete">DELETE
 ### <a name="6patch">PATCH
 
